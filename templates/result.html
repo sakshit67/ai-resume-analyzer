@@ -1,0 +1,65 @@
+<!-- =========================
+templates/result.html
+========================= -->
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Resume Analysis Result</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            background-color: #f2f2f2;
+            padding: 30px;
+        }
+
+        .container{
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        h1{
+            color: blue;
+        }
+
+        .text-box{
+            background: #eee;
+            padding: 15px;
+            border-radius: 5px;
+            max-height: 300px;
+            overflow-y: scroll;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Resume Analysis</h1>
+
+        <h2>Resume Score: {{ score }}/100</h2>
+
+        <h2>Job Match Score: {{ match_score }}%</h2>
+
+        <h2>Extracted Resume Text:</h2>
+
+        <div class="text-box">
+
+            <p>{{ extracted_text }}</p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
